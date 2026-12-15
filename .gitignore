@@ -74,3 +74,62 @@ htmlcov/
 *.pyc
 *.pyo
 *.pyd
+
+# Distribution / Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# uv
+.python-version
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Examples
+examples/**/node_modules/
+examples/**/.expo/
+examples/**/dist/
+examples/**/.vite/
+examples/**/*.local
+examples/**/npm-debug.*
+examples/**/*.jks
+examples/**/*.p8
+examples/**/*.p12
+examples/**/*.key
+examples/**/*.mobileprovision
+examples/**/*.orig.*
+examples/**/web-build/
+
+# Documentation
+docs/api/_build/
+docs/api/api
+
+# Pipecat specific
+whisker_setup.py
+
+# MoQ transport
+*.pem
+
+# Release-eval run artifacts (logs and conversation recordings)
+scripts/release-evals/test-runs/
+
+# Vercel
+.vercel

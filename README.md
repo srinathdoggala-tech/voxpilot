@@ -175,7 +175,6 @@ flowchart TD
 ## 📁 Project Structure
 
 ```
-voxpilot/
 ├── agents/          # Multi-agent supervisor & VoiceRouterAgent
 ├── api/             # FastAPI REST & WebSocket endpoints (/voice, /knowledge, /sessions, /evals, /health)
 ├── conversation/    # Conversational state engine & turn manager
@@ -190,7 +189,25 @@ voxpilot/
 ├── security/        # Risk classifier & Human-in-the-Loop safety
 ├── tasks/           # Background task scheduler
 ├── tools/           # Safe tool registry & safe AST calculator
-└── config.py        # Pydantic platform configuration settings
+├── config.py        # Pydantic platform configuration settings
+├── .agents/         # Agent development skills
+├── .claude/         # Claude Code integration
+├── .claude-plugin/  # Claude plugin configuration
+├── .github/         # GitHub workflows & issue templates
+├── changelog/       # Towncrier changelog fragments
+├── docs/            # Documentation
+├── examples/        # Example bots and applications
+├── scripts/         # Utility scripts
+├── tests/           # Test suite
+├── src/pipecat/     # Core Pipecat framework (frame-based pipeline)
+├── frontend/        # Next.js Web Studio UI
+├── Dockerfile.backend
+├── Dockerfile.frontend
+├── docker-compose.yml
+├── pyproject.toml
+├── uv.lock
+├── .env.example
+└── README.md
 ```
 
 ---
